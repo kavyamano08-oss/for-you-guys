@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Forever Us ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- NAV -->
+  <nav>
+    <span class="logo">Forever Us ❤️</span>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#journey">Our Journey</a></li>
+      <li><a href="#friends">Friends</a></li>
+      <li><a href="#places">Places</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="hero-content fade-in">
+      <h1>Forever Us ❤️</h1>
+      <p class="subtitle">A group of people who came into my life as colleagues… but slowly became my home.</p>
+      <p class="small-line">Not every story is planned. Some just happen… and become everything.</p>
+      <a href="#journey" class="btn">Touch here to see our journey 🤭</a>
+    </div>
+  </section>
+
+  <!-- OUR JOURNEY -->
+  <section id="journey">
+    <h2 class="section-title fade-in">Our Journey</h2>
+    <div class="journey-text fade-in">
+      <p>It all started in an office in 2025.<br>We didn't know we would become this important to each other.</p>
+
+      <div class="journey-funny">
+        <p class="funny-title">First impressions lam romba comedy ah irundhuchu 😅</p>
+        <p>
+          Poorani ah paathu romba silent nu nenachen… aana apdi illa.<br>
+          Kalai ah paathu konjam attitude nu nenachen.<br>
+          Anish ah paathu – 'yaara ivan ivlo height ah irukaanu' 😄<br>
+          Mukesh ah paathu – 'intha office la konjam paakra maari irukaan' nu.<br>
+          Tejo ah paathu – romba naal experience irukara employee nu nenachen.<br>
+          Varshini ah paathu – 'seriyana lusu' nu nenachen 😂
+        </p>
+        <p>aana ipa ethumey apdi ilaa</p>
+      </div>
+
+      <p>But slowly… everything changed.</p>
+      <p>
+        From small talks to daily conversations,<br>
+        from work time to fun time,<br>
+        from silence to laughter…
+      </p>
+      <p>We became something real.</p>
+      <p>
+        There were no big events…<br>
+        but every single day became a memory.
+      </p>
+      <p>
+        Especially that one day — <strong>February 7.</strong><br>
+        A random movie, silly weight machine moments,<br>
+        endless teasing and laughter we can never forget.
+      </p>
+      <p>Some bonds don't need big reasons.<br>They just happen… and stay.</p>
+    </div>
+  </section>
+
+  <!-- FRIENDS -->
+  <section id="friends">
+    <h2 class="section-title fade-in">naangatha 💖</h2>
+    <div class="friends-grid">
+
+      <div class="friend-card fade-in" onclick="openModal('mukesh')">
+        <img src="image/imagesmukesh.jpg.jpeg" alt="Mukesh"/>
+        <h3>Mukesh 🤍</h3>
+      </div>
+
+      <div class="friend-card fade-in" onclick="openModal('anish')">
+        <img src="image/imagesanish.jpg.jpeg" alt="Anish" style="object-position: center 20%;"/>
+        <h3>Anish 😄</h3>
+      </div>
+
+      <div class="friend-card fade-in" onclick="openModal('kalai')">
+        <img src="image/imageskalai.jpg.jpeg" alt="Kalai"/>
+        <h3>Kalai 💜</h3>
+      </div>
+
+      <div class="friend-card fade-in" onclick="openModal('poorani')">
+        <img src="image/imagespoorani.jpg.jpeg" alt="Poorani"/>
+        <h3>Poorani 🌸</h3>
+      </div>
+
+      <div class="friend-card fade-in" onclick="openModal('tejo')">
+        <img src="image/imagestejo.jpg.jpeg" alt="Tejo"/>
+        <h3>Tejo ✨</h3>
+      </div>
+
+      <div class="friend-card fade-in" onclick="openModal('varshini')">
+        <img src="image/imagesvarshini.jpg.jpeg" alt="Varshini"/>
+        <h3>Varshini 🤍</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PLACES -->
+  <section id="places">
+    <h2 class="section-title fade-in">Our Places 🗺️</h2>
+    <p class="places-hint fade-in">flip pannunga 🤭</p>
+    <div class="places-grid">
+
+      <div class="place-flip fade-in">
+        <div class="place-flip-inner">
+          <div class="place-front">
+            <img src="image/places/office.png.jpg" alt="Office"/>
+            <span class="place-label">Office Corner</span>
+          </div>
+          <div class="place-back">
+            <h4>Office Corner 🏢</h4>
+            <p>Where it all began. The first seat, the first hello, the first awkward silence that slowly turned into something beautiful. This place will always be where our bonds were born. 🌱</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-flip fade-in">
+        <div class="place-flip-inner">
+          <div class="place-front">
+            <img src="image/places/tea-shop.png.jpg" alt="Tea Shop"/>
+            <span class="place-label">Thirumathi Tea Cafe</span>
+          </div>
+          <div class="place-back">
+            <h4>Thirumathi Tea Cafe ☕</h4>
+            <p>Our regular spot. The one place we can never forget. So many conversations, so much laughter, so many memories were made over a simple cup of tea. Marakave mudiyatha memories irukku inga. 🍵</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-flip fade-in">
+        <div class="place-flip-inner">
+          <div class="place-front">
+            <img src="image/places/shawarma.png.jpg" alt="Shawarma"/>
+            <span class="place-label">Arabian Shawarma Hub</span>
+          </div>
+          <div class="place-back">
+            <h4>Arabian Shawarma Hub 🌯</h4>
+            <p>Me and Varshu adikadi adampudichuu vaangi sapduvom la… and Mukesh ah vechu senchirukum anga. That drama, that laughter — athu marakave mudiyathu. 😂❤️</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-flip fade-in">
+        <div class="place-flip-inner">
+          <div class="place-front">
+            <img src="image/places/theatre.png.jpg" alt="Theatre"/>
+            <span class="place-label">Karpagam Theatre</span>
+          </div>
+          <div class="place-back">
+            <h4>Karpagam Theatre 🎬</h4>
+            <p>Our first day out together. Love movie with friends — February 7. Weight machine moments, endless teasing, and a night full of laughter we'll carry forever. 🎬💖</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2 class="section-title fade-in">Our Memories 📸</h2>
+    <div class="slideshow-wrap fade-in">
+      <div class="slideshow">
+        <div class="slide active"><img src="image/gallery/photo1.jpg.jpg" alt=""/><span class="slide-caption">just us 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/photo2.jpg.jpg" alt=""/><span class="slide-caption">where it all began 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/photo3.jpg.jpg" alt=""/><span class="slide-caption">real ones 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/photo4.jpg.jpg" alt=""/><span class="slide-caption">never gonna end 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imagesmukesh.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">my solace zone 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imagesanish.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">unexpected one 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imageskalai.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">my gurl 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imagespoorani.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">the one i didn't expect 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imagestejo.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">lil one 🧿🤍</span></div>
+        <div class="slide"><img src="image/gallery/imagesvarshini.jpg.jpeg" alt="" style="object-position: center 25%;"/><span class="slide-caption">my side chik 🧿🤍</span></div>
+      </div>
+      <div class="slide-controls">
+        <button class="slide-btn" onclick="changeSlide(-1)">&#8592;</button>
+        <span class="slide-counter" id="slideCounter">1 / 10</span>
+        <button class="slide-btn" onclick="changeSlide(1)">&#8594;</button>
+      </div>
+      <div class="slide-dots" id="slideDots"></div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="final">
+    <div class="final-text fade-in">
+      <p>This is not just friendship…</p>
+      <h2>this is Forever Us ❤️</h2>
+      <p class="made-by">made with love 🤍</p>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <img id="modalImg" src="" alt=""/>
+      <h2 id="modalName"></h2>
+      <p id="modalDesc"></p>
+      <audio id="modalAudio" controls></audio>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
